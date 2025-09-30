@@ -1,0 +1,6 @@
+__pycache__/
+
+build-temp*
+ippolitov_devel_sandbox/
+output/
+outputs/
